@@ -1,10 +1,10 @@
-# 🗳️ Israeli 2026 General Election Forecasting Model
+# Israeli 2026 General Election Forecasting Model
 
 An end-to-end probabilistic election forecasting pipeline built in Python. The model aggregates official pre-election polls, applies statistical time-decay and sample-size weighting, simulates the 120-seat Knesset allocation using Israel's two-tier Bader-Ofer method (including official surplus-vote agreements), and quantifies electoral uncertainty via a 1,000-run Monte Carlo simulation.
 
 ---
 
-## 📊 Executive Summary & Final Forecast
+## Executive Summary & Final Forecast
 
 Based on **36 official pre-election polls** published during the final 25 days of the campaign, the model projects the following seat distribution across the 120-seat parliament:
 
@@ -32,7 +32,7 @@ Based on **36 official pre-election polls** published during the final 25 days o
 
 ---
 
-## 🔍 Data Sourcing & Dataset Selection Strategy
+## Data Sourcing & Dataset Selection Strategy
 
 Before building the predictive pipeline, multiple candidate data sources were evaluated against real-world operational constraints (zero primary-data collection budget, strict requirement for verifiable institutional sources, and high-frequency temporal signal):
 
@@ -45,7 +45,7 @@ Before building the predictive pipeline, multiple candidate data sources were ev
 
 ---
 
-## ⚙️ Statistical Methodology & Pipeline
+## Statistical Methodology & Pipeline
 
 ### 1. Dual-Dimensional Poll Weighting
 Rather than treating all polls equally, each poll $i$ is assigned a normalized weight $w_i$ combining temporal recency and statistical precision:
@@ -67,7 +67,7 @@ To account for sampling error and threshold cliff effects, the model executes **
 
 ---
 
-## 📁 Repository Structure
+## Repository Structure
 
 ```text
 ├── data/
