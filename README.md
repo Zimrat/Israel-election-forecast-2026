@@ -87,3 +87,13 @@ To account for sampling error and threshold cliff effects, the model executes **
 │   └── election_forecast.png      # Visualization of projected seats & 95% CIs
 ├── requirements.txt               # Python dependencies
 └── README.md                      # Project documentation
+```
+
+---
+
+## Quickstart
+
+```bash
+pip install -r requirements.txt
+python src/election_model.py
+```
