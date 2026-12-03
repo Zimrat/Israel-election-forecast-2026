@@ -25,6 +25,8 @@ Based on **36 official pre-election polls** published during the final ~3.5 week
 | **Amcha Yisrael** | 0.2% | 0.0 | **0** | 0 - 0 |
 | **Other Parties** | 0.0% | 0.0 | **0** | 0 - 0 |
 
+![Projected Seat Distribution](assets/election_forecast.png)
+
 ### Key Analytical Takeaways
 * **Threshold Stability:** All 11 leading parties clear the 3.25% electoral threshold in **100%** of Monte Carlo simulations.
 * **High-Risk Contenders:** *Reservists* clears the threshold in only **6.4%** of simulated scenarios (95% CI: `0 - 4`), while *Amcha Yisrael* passes in just **0.2%**.
