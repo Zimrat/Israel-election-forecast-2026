@@ -82,8 +82,6 @@ To account for sampling error and threshold cliff effects, the model executes **
 │   └── monte_carlo_results.csv    # Final simulation output (mean seats, 95% CI, pass probabilities)
 ├── src/
 │   └── election_model.py          # Modular Python pipeline (weighting, Bader-Ofer, Monte Carlo)
-├── notebooks/
-│   └── election_forecast.ipynb    # Interactive Google Colab notebook
 ├── assets/
 │   └── election_forecast.png      # Visualization of projected seats & 95% CIs
 ├── requirements.txt               # Python dependencies
