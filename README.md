@@ -47,7 +47,8 @@ Following preliminary exploratory runs, the dataset was scoped to **36 official 
 * **Temporal Decay Diminishing Returns:** Because the model applies an exponential time-decay function ($t_{1/2} = 14\text{ days}$), polls older than ~3.5 weeks carry negligible marginal weight, meaning additional older filings add extraction overhead without meaningfully improving forecast accuracy.
 * **Complete Coverage:** Captures the entirety of official institutional polls published during the decisive final stretch of the campaign.
 
-**Data Engineering:** All 36 official filings were extracted, audited, and structured into a unified dataset (`polls_dataset.csv`). Non-independent lists (such as *Blue and White*) were excluded, and party shares were re-normalized to 100% per poll to ensure mathematical consistency.
+**Data Extraction & Engineering Pipeline:**
+All 36 official poll reports were sourced directly from the [Israeli Central Elections Committee Official Registry](https://www.gov.il/he/Departments/DynamicCollectors/knesset_election_polls_26?skip=30&Knesset_26=1&date_the_survey_from=2026-10-11). Because these filings are published as unstructured PDF documents with varying layouts across polling institutes, an automated LLM-assisted extraction pipeline was used to parse key fields (pollster, publisher, fieldwork dates, sample size, margin of error, and party vote shares) into a structured tabular format. Every extracted record underwent manual validation against the original PDF filings to eliminate parsing errors. Finally, non-independent lists (such as *Blue and White*) were removed, and party shares were re-normalized to 100% per poll to construct `polls_dataset.csv`.
 
 ---
 
