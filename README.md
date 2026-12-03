@@ -2,6 +2,7 @@
 
 A probabilistic election forecasting pipeline built in Python. The model aggregates official pre-election polls, applies statistical time-decay and sample-size weighting, simulates the 120-seat Knesset allocation using Israel's two-tier Bader-Ofer method (including official surplus-vote agreements), and quantifies electoral uncertainty via a 1,000-run Monte Carlo simulation.
 
+This forecasting model placed 3rd in the 2026 election forecasting competition. See the [official competition results](https://barakino.github.io/election-2026-results/#misses) for full leaderboard details.
 ---
 
 ## Executive Summary & Final Forecast
